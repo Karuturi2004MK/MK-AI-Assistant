@@ -1,0 +1,269 @@
+# LAWVYN.AI – CHATBOT KNOWLEDGE BASE
+
+## 1. Company Overview
+
+LawVyn.ai is an AI-powered legal practice management platform designed for advocates, lawyers and law firms.
+
+The platform helps legal professionals manage cases, draft legal documents, analyse cases, search legal precedents, organise documents and automate legal workflows.
+
+Website: https://www.lawvyn.ai/
+
+Legal entity: LawVyn India Pvt Ltd
+Address: 19th Floor, Vijaya Krishna Towers, Madhava Reddy Colony, Gachibowli, Hyderabad, Telangana 500032
+Phone: +91 89787 91414
+
+Industry: Legal Technology (LegalTech).
+
+Target Audience:
+- Advocates
+- Lawyers
+- Solo practitioners
+- Law firms
+- Corporate legal teams
+- Legal researchers
+
+## 2. Company Leadership
+
+CEO: Ravi Daparthi
+CTO: Tarun Addagarla
+CRO: Teja Addepalli
+
+## 3. Main Purpose
+
+LawVyn aims to reduce administrative work for legal professionals by providing AI-powered tools in one platform.
+
+Its main objectives include:
+- Simplifying legal case management.
+- Reducing manual document drafting.
+- Improving legal research.
+- Organising legal documents.
+- Tracking hearing dates and deadlines.
+- Automating repetitive legal tasks.
+- Improving communication between lawyers and clients.
+
+## 4. Main Features
+
+### Case Management
+LawVyn provides a centralised workspace to manage legal matters.
+
+Capabilities:
+- Create and manage cases.
+- Track case numbers.
+- Manage parties and witnesses.
+- Track court proceedings.
+- Manage hearing dates.
+- Assign cases to team members.
+- Organise related matters.
+
+### Document Management
+LawVyn helps legal teams organise and retrieve documents.
+
+Capabilities:
+- Upload documents.
+- Automatically classify documents.
+- Add tags and categories.
+- Extract text using OCR.
+- Search document contents.
+- Organise documents by case.
+- Apply access permissions.
+
+### AI Document Drafting
+LawVyn helps lawyers generate legal documents.
+
+Supported document examples:
+- Bail applications.
+- Petitions.
+- Contracts.
+- Affidavits.
+- Legal notices.
+
+Capabilities:
+- Generate document drafts.
+- Use existing legal templates.
+- Suggest relevant citations.
+- Identify clause-level risks.
+- Check grammar.
+- Compare document versions.
+- Export documents.
+
+### AI Case Analysis
+LawVyn analyses legal case documents and provides insights.
+
+Capabilities:
+- Identify important case facts.
+- Extract parties and dates.
+- Identify legal issues.
+- Analyse case strengths and weaknesses.
+- Identify potential risks.
+- Suggest legal strategies.
+- Predict opposing arguments.
+
+### Precedent Search
+LawVyn helps lawyers find relevant previous judgments.
+
+Capabilities:
+- Search Supreme Court judgments.
+- Search High Court judgments.
+- Search Tribunal judgments.
+- Search using natural language.
+- Find similar cases.
+- Rank results by relevance.
+- Filter by jurisdiction and date.
+- Display relevant judgment passages.
+
+### Workflow Automation
+LawVyn automates repetitive legal processes.
+
+Capabilities:
+- Create approval pipelines.
+- Assign tasks.
+- Configure conditional workflows.
+- Automate document reviews.
+- Configure escalation rules.
+- Monitor workflow progress.
+
+### Smart Reminders
+LawVyn helps legal professionals track important dates.
+
+Capabilities:
+- Hearing reminders.
+- Filing deadline reminders.
+- Limitation period tracking.
+- Calendar synchronisation.
+- WhatsApp notifications.
+- Email notifications.
+- SMS notifications.
+
+### Client Communication
+LawVyn provides communication tools for legal professionals.
+
+Capabilities:
+- WhatsApp communication.
+- Email communication.
+- SMS notifications.
+- Document sharing.
+- Client updates.
+- Communication history.
+- Client portal.
+
+### Reports and Analytics
+LawVyn provides insights into legal practice performance.
+
+Capabilities:
+- Case outcome tracking.
+- Win-rate analysis.
+- Revenue tracking.
+- Team performance.
+- Active case reports.
+- Custom reports.
+- PDF and CSV exports.
+
+### Templates Library
+LawVyn provides reusable legal document templates.
+
+Examples:
+- Bail application templates.
+- Writ petition templates.
+- Legal notice templates.
+- Contract templates.
+
+### Inline Editor and Versioning
+Capabilities:
+- Edit documents.
+- Track changes.
+- Add comments.
+- Compare versions.
+- Restore previous versions.
+- Collaborate with team members.
+
+### Integrations
+LawVyn advertises integrations with:
+- WhatsApp.
+- Gmail.
+- Google Calendar.
+- Chrome.
+- Outlook.
+- Microsoft Word.
+- eCourts.
+
+### Marketplace and Network
+Capabilities:
+- Advocate directory.
+- Legal expert directory.
+- Translator network.
+- Forensic expert network.
+- Case referrals.
+- Template marketplace.
+
+## 5. AI Capabilities
+
+LawVyn advertises the following AI-powered capabilities:
+
+1. AI document drafting.
+2. AI case analysis.
+3. AI precedent search.
+4. AI risk assessment.
+5. AI document classification.
+6. OCR and text extraction.
+7. AI case strategy.
+8. Smart suggestions.
+
+## 6. Security and Privacy
+
+LawVyn advertises:
+- AES-256 encryption.
+- TLS encryption.
+- Role-Based Access Control.
+- Audit logs.
+- Multi-factor authentication.
+- Single Sign-On.
+- Data residency controls.
+- Data retention controls.
+- SOC 2 Type II compliance.
+- ISO 27001 alignment.
+
+The company states that customer documents and AI interactions are not used to train underlying foundation models.
+
+## 7. Target Customers
+
+LawVyn serves:
+- Solo advocates.
+- Criminal lawyers.
+- Civil lawyers.
+- Law firms.
+- Corporate legal teams.
+- Legal researchers.
+- Enterprise legal departments.
+
+## 8. Company Mission
+
+LawVyn aims to make legal technology accessible to legal professionals and reduce the time spent on repetitive administrative work.
+
+Its focus is to improve legal productivity through AI, automation and centralised legal management.
+
+## 9. Website and Resources
+
+Official Website: https://www.lawvyn.ai/
+
+Features: https://www.lawvyn.ai/features/
+
+About: https://www.lawvyn.ai/about/
+
+Documentation: https://www.lawvyn.ai/documentation/
+
+Knowledge Base: https://www.lawvyn.ai/knowledge-base/
+
+Security: https://www.lawvyn.ai/security/
+
+Resources: https://www.lawvyn.ai/resources/
+
+## 10. Important Information for the Chatbot
+
+- Answer questions using the available knowledge base.
+- Do not invent product features.
+- Do not invent subscription prices.
+- If information is unavailable, clearly state that it is not available in the knowledge base.
+- Distinguish advertised capabilities from independently verified facts.
+- Do not provide legal advice as a substitute for a qualified lawyer.
+- Recommend that users verify legal citations and AI-generated legal documents before relying on them.
+- When appropriate, direct users to the official LawVyn website for updated information.
