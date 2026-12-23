@@ -5,7 +5,7 @@ NSE tickers end with .NS and BSE tickers end with .BO (e.g. RELIANCE.NS).
 """
 from typing import Optional
 
-from config import logger
+from backend.config import logger
 
 
 try:

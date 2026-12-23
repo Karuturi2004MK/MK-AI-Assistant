@@ -2,8 +2,8 @@ import re
 
 from sqlalchemy import func, select
 
-from database import SessionLocal
-from models import DocumentChunk
+from backend.database import SessionLocal
+from backend.models import DocumentChunk
 
 
 def search_document_chunks(question: str, limit: int = 4) -> str | None:

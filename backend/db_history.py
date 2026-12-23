@@ -1,6 +1,7 @@
 from sqlalchemy import select
-from database import SessionLocal
-from models import Conversation, Message
+
+from backend.database import SessionLocal
+from backend.models import Conversation, Message
 
 
 def load_history(session_id: str, limit: int = 20):
@@ -13,4 +14,5 @@ def load_history(session_id: str, limit: int = 20):
             .order_by(Message.id.desc())
             .limit(limit)
         ).all()
+
     return list(reversed(rows))

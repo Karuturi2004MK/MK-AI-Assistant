@@ -4,7 +4,7 @@ Plain DuckDuckGo search (no LangChain here). Returns formatted text.
 """
 import time
 
-from config import logger, SEARCH_MAX_RESULTS, SEARCH_RETRIES
+from backend.config import logger, SEARCH_MAX_RESULTS, SEARCH_RETRIES
 
 # Maintained package is `ddgs` (the old `duckduckgo_search` was renamed).
 try:

@@ -8,12 +8,13 @@ from dotenv import load_dotenv
 load_dotenv()
 
 SECRET_KEY = os.getenv("SECRET_KEY")
+
 if not SECRET_KEY:
-    raise RuntimeError("SECRET_KEY is not set in .env")
+    raise RuntimeError("SECRET_KEY environment variable is missing.")
 
 ALGORITHM = "HS256"
 TOKEN_HOURS = 24
-MAX_PASSWORD_BYTES = 72     # bcrypt ignores anything longer
+MAX_PASSWORD_BYTES = 72
 
 
 def hash_password(password: str) -> str:
@@ -22,8 +23,10 @@ def hash_password(password: str) -> str:
 
 def verify_password(password: str, password_hash: str) -> bool:
     data = password.encode()
+
     if len(data) > MAX_PASSWORD_BYTES:
         return False
+
     return bcrypt.checkpw(data, password_hash.encode())
 
 
@@ -32,6 +35,7 @@ def create_token(user_id: int) -> str:
         "sub": str(user_id),
         "exp": datetime.now(timezone.utc) + timedelta(hours=TOKEN_HOURS),
     }
+
     return jwt.encode(payload, SECRET_KEY, algorithm=ALGORITHM)
 
 
@@ -40,5 +44,6 @@ def decode_token(token: str) -> int | None:
     try:
         payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
         return int(payload["sub"])
+
     except (jwt.PyJWTError, KeyError, ValueError):
         return None

@@ -7,12 +7,12 @@ from fastapi.responses import FileResponse
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from chat_service import generate_reply
-from config import FRONTEND_DIR, logger
-from database import get_db
-from dependencies import get_current_user
-from models import Conversation, Message, User
-from schemas import ChatRequest
+from backend.chat_service import generate_reply
+from backend.config import FRONTEND_DIR, logger
+from backend.database import get_db
+from backend.dependencies import get_current_user
+from backend.models import Conversation, Message, User
+from backend.schemas import ChatRequest
 
 router = APIRouter()
 

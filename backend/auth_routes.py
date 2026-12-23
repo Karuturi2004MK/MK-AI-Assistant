@@ -3,11 +3,16 @@ from sqlalchemy import select
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
-from database import get_db
-from dependencies import get_current_user
-from models import User
-from schemas import AuthRequest
-from security import MAX_PASSWORD_BYTES, create_token, hash_password, verify_password
+from backend.database import get_db
+from backend.dependencies import get_current_user
+from backend.models import User
+from backend.schemas import AuthRequest
+from backend.security import (
+    MAX_PASSWORD_BYTES,
+    create_token,
+    hash_password,
+    verify_password,
+)
 
 router = APIRouter(prefix="/auth", tags=["auth"])
 

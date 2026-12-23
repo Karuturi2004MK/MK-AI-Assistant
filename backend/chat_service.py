@@ -21,12 +21,12 @@ from langchain_core.messages import (
     ToolMessage,
 )
 
-from company import get_full_company_text
-from config import logger, MAX_TOOL_ITERATIONS, MAX_HISTORY_MESSAGES
-from db_history import load_history
-from llm import llm, llm_with_tools
-from prompts import get_system_prompt
-from tools import TOOLS_BY_NAME
+from backend.company import get_full_company_text
+from backend.config import logger, MAX_TOOL_ITERATIONS, MAX_HISTORY_MESSAGES
+from backend.db_history import load_history
+from backend.llm import llm, llm_with_tools
+from backend.prompts import get_system_prompt
+from backend.tools import TOOLS_BY_NAME
 
 
 # Spellings that should trigger the LawVyn company facts
