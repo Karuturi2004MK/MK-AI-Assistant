@@ -5,6 +5,7 @@ pydantic
 langchain-core
 langchain-groq
 ddgs>=9.16.1
+yfinance
 sqlalchemy
 psycopg2-binary
 alembic
