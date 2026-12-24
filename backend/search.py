@@ -26,7 +26,7 @@ PAGE_TIMEOUT = 8        # seconds
 
 def fetch_page(url: str) -> str:
     """Return the page text, or "" if the page cannot be read."""
-    if not url:
+    if not url.startswith("http"):
         return ""
     try:
         page = DDGS(timeout=PAGE_TIMEOUT).extract(url, fmt="text_plain")
