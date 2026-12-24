@@ -19,8 +19,8 @@ except ImportError:
             "No DuckDuckGo search package found. Run: pip install -U ddgs"
         ) from exc
 
-PAGES_TO_READ = 3       # how many top results to open
-PAGE_CHAR_LIMIT = 2500  # text kept from each page
+PAGES_TO_READ = 2       # how many top results to open
+PAGE_CHAR_LIMIT = 1200  # text kept from each page
 PAGE_TIMEOUT = 8        # seconds
 
 
