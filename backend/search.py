@@ -1,8 +1,10 @@
 """
 search.py
-Plain DuckDuckGo search (no LangChain here). Returns formatted text.
+Plain DuckDuckGo search (no LangChain here). Returns formatted text,
+including page text for the top results.
 """
 import time
+from concurrent.futures import ThreadPoolExecutor
 
 from backend.config import logger, SEARCH_MAX_RESULTS, SEARCH_RETRIES
 
@@ -16,6 +18,43 @@ except ImportError:
         raise RuntimeError(
             "No DuckDuckGo search package found. Run: pip install -U ddgs"
         ) from exc
+
+PAGES_TO_READ = 3       # how many top results to open
+PAGE_CHAR_LIMIT = 2500  # text kept from each page
+PAGE_TIMEOUT = 8        # seconds
+
+
+def fetch_page(url: str) -> str:
+    """Return the page text, or "" if the page cannot be read."""
+    if not url:
+        return ""
+    try:
+        page = DDGS(timeout=PAGE_TIMEOUT).extract(url, fmt="text_plain")
+        return str(page.get("content", "")).strip()[:PAGE_CHAR_LIMIT]
+    except Exception as e:
+        # Some sites block this; the snippet is still used.
+        logger.warning("Page read failed for %s: %s: %s", url, type(e).__name__, e)
+        return ""
+
+
+def format_results(results: list) -> str:
+    """One separate block per source, so facts are not mixed up."""
+    urls = [r.get("href", "") for r in results[:PAGES_TO_READ]]
+    with ThreadPoolExecutor(max_workers=PAGES_TO_READ) as pool:
+        pages = list(pool.map(fetch_page, urls))
+
+    blocks = []
+    for i, r in enumerate(results):
+        block = (
+            f"[Source {i + 1}]\n"
+            f"Title: {r.get('title', '')}\n"
+            f"URL: {r.get('href', '')}\n"
+            f"Snippet: {r.get('body', '')}"
+        )
+        if i < len(pages) and pages[i]:
+            block += f"\nPage text: {pages[i]}"
+        blocks.append(block)
+    return "\n\n".join(blocks)
 
 
 def execute_search(
@@ -39,15 +78,8 @@ def execute_search(
             )
 
             if results:
-                blocks = []
-                for r in results:
-                    blocks.append(
-                        f"Title: {r.get('title', '')}\n"
-                        f"URL: {r.get('href', '')}\n"
-                        f"Snippet: {r.get('body', '')}"
-                    )
                 logger.info("DuckDuckGo returned %d results.", len(results))
-                return "\n\n".join(blocks)
+                return format_results(results)
 
             logger.warning("DuckDuckGo returned no results (attempt %d).", attempt)
 

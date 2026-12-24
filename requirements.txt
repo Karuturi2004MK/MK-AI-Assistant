@@ -4,7 +4,7 @@ python-dotenv
 pydantic
 langchain-core
 langchain-groq
-ddgs
+ddgs>=9.16.1
 sqlalchemy
 psycopg2-binary
 alembic
